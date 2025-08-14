@@ -1,0 +1,41 @@
+{
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.1",
+    "@radix-ui/react-slot": "^1.2.3",
+    "@tanstack/react-query": "^5.85.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "class-variance-authority": "^0.7.1",
+    "connect-pg-simple": "^10.0.0",
+    "drizzle-kit": "^0.31.4",
+    "drizzle-orm": "^0.44.4",
+    "drizzle-zod": "^0.8.3",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "install": "^0.13.0",
+    "lucide-react": "^0.539.0",
+    "npm": "^11.5.2",
+    "passport": "^0.7.0",
+    "passport-local": "^1.0.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "session": "^0.1.0",
+    "tailwindcss": "^4.1.11",
+    "vite": "^7.1.2",
+    "wouter": "^3.7.1",
+    "ws": "^8.18.3",
+    "zod": "^4.0.17"
+  },
+  "devDependencies": {
+    "@tanstack/react-query-devtools": "^5.85.0",
+    "@types/connect-pg-simple": "^7.0.3",
+    "@types/express": "^5.0.3",
+    "@types/express-session": "^1.18.2",
+    "@types/node": "^24.2.1",
+    "@types/passport": "^1.0.17",
+    "@types/passport-local": "^1.0.38",
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "@types/ws": "^8.18.1",
+    "typescript": "^5.9.2"
+  }
+}
